@@ -23,7 +23,7 @@ Beyond the tests, verify changes with `npm run build` plus a manual pass of the 
 
 ## Architecture
 
-Next.js 15 App Router, TypeScript strict, Tailwind v4 plus a dedicated glass-material CSS layer.
+Next.js 16 App Router, TypeScript strict, Tailwind v4 plus a dedicated glass-material CSS layer.
 
 The compiler pipeline:
 
